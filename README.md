@@ -1,18 +1,19 @@
-# Feather HTTP - URLSession
+# Feather HTTP - URLSession Executor
 
-URLSession-backed executor for [Feather HTTP](https://github.com/feather-framework/feather-http).
+URLSession-based implementation for the Feather HTTP API package.
 
 [
     ![Release: 1.0.0-beta.1](https://img.shields.io/badge/Release-1.0.0--beta.1-F05138)
-](https://github.com/feather-framework/feather-http/releases/tag/1.0.0-beta.1)
+](https://github.com/feather-framework/feather-http-urlsession/releases/tag/1.0.0-beta.1)
 
 ## Features
 
-- URLSession transport for `FeatherHTTP.HTTPExecutor`
+- URLSession transport for the Feather HTTP executor API
 - Designed for modern Swift concurrency
-- Supports absolute URLs, request `scheme`/`authority`, or a configured base URL
-- Supports per-request `RequestOptions`, including URLSession timeout forwarding
-- Unit tests and code coverage
+- Supports absolute URLs, request scheme and authority, or a configured base URL
+- Supports per-request options, including URLSession timeout forwarding
+- Response helpers from Feather HTTP for status, headers, text, JSON, and streaming bodies
+- Unit tests with code coverage support
 
 ## Requirements
 
@@ -33,7 +34,7 @@ URLSession-backed executor for [Feather HTTP](https://github.com/feather-framewo
 Use Swift Package Manager; add the dependency to your `Package.swift` file:
 
 ```swift
-.package(url: "https://github.com/feather-framework/feather-http-urlsession", from: "1.0.0-beta.1"),
+.package(url: "https://github.com/feather-framework/feather-http-urlsession", exact: "1.0.0-beta.1"),
 ```
 
 Then add `FeatherHTTPURLSession` to your target dependencies:
@@ -70,7 +71,7 @@ try await executor.withOperation(
 > [!WARNING]
 > This repository is a work in progress, things can break until it reaches v1.0.0.
 
-## Executor Implementations
+## Executor implementations
 
 The following Swift executor implementations are available:
 
@@ -89,4 +90,4 @@ The following Swift executor implementations are available:
 
 ## Contributing
 
-[Pull requests](https://github.com/feather-framework/feather-http/pulls) are welcome. Please keep changes focused and include tests for new logic.
+[Pull requests](https://github.com/feather-framework/feather-http-urlsession/pulls) are welcome. Please keep changes focused and include tests for new logic.

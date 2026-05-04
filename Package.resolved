@@ -1,13 +1,13 @@
 {
-  "originHash" : "5a0d65c0721cd96cf30d830efdb7351afee431ff2cc016b18eb905f0e1ff65fd",
+  "originHash" : "83080128e6e2fcfa4a12df8ca3dd058b9075a9dedca25e0a2defa20cf0fb33fa",
   "pins" : [
     {
       "identity" : "feather-http",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/feather-framework/feather-http",
       "state" : {
-        "branch" : "main",
-        "revision" : "a9a62ce791dcc742d0e10c2f7df86bed628e1fd2"
+        "revision" : "a9a62ce791dcc742d0e10c2f7df86bed628e1fd2",
+        "version" : "1.0.0-beta.1"
       }
     },
     {

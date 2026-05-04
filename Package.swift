@@ -34,8 +34,7 @@ let package = Package(
         .library(name: "FeatherHTTPURLSession", targets: ["FeatherHTTPURLSession"]),
     ],
     dependencies: [
-//        .package(url: "https://github.com/feather-framework/feather-http", from: "1.0.0"),
-        .package(url: "https://github.com/feather-framework/feather-http", branch: "main"),
+        .package(url: "https://github.com/feather-framework/feather-http", exact: "1.0.0-beta.1"),
         // [docc-plugin-placeholder]
     ],
     targets: [
