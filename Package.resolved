@@ -1,0 +1,33 @@
+{
+  "originHash" : "5a0d65c0721cd96cf30d830efdb7351afee431ff2cc016b18eb905f0e1ff65fd",
+  "pins" : [
+    {
+      "identity" : "feather-http",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/feather-framework/feather-http",
+      "state" : {
+        "branch" : "main",
+        "revision" : "a9a62ce791dcc742d0e10c2f7df86bed628e1fd2"
+      }
+    },
+    {
+      "identity" : "swift-http-types",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-http-types",
+      "state" : {
+        "revision" : "45eb0224913ea070ec4fba17291b9e7ecf4749ca",
+        "version" : "1.5.1"
+      }
+    },
+    {
+      "identity" : "swift-openapi-runtime",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-openapi-runtime",
+      "state" : {
+        "revision" : "f039fa6d6338aab5164f3d1be16281524c9a8f89",
+        "version" : "1.11.0"
+      }
+    }
+  ],
+  "version" : 3
+}
